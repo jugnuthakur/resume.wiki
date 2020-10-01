@@ -1,0 +1,15 @@
+Current Designation: Member of Technical Staff with ColorTokens Inc.
+Summary: A professional with of 10.6 years experiences with multiple Network Security vendors. For around 9 years Worked on Firewall, Email Security, NFV and SDN in high pressure Technical Support environment. A quick learner and adaptive according to business and customer's demand. Later moved to Manual testing on micro-segmentation and VPN solutions.
+
+Technical Expertise
+1). Firewall ( Hardware and host based both )
+       Worked on Alactel-Lucent Brick, Palo Alto, Brocade Vyatta, Juniper SRX.
+       Iptables, Windows Defender
+2). IPsec VPN
+       StrongSwan
+3). Operation System:
+       Good with operating Windows Server, Ubuntu Linux. Deploying AD, DNS, Network Load Balancer on Windows server. Also, good with operating Linux 
+       operating system.
+4). Packet Analyzer:
+       tcpdump, Wireshark and tshark, Windows Network Monitor.
+5). Good understanding of TLS decryption used by Firewall and Web proxies.
